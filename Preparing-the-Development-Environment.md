@@ -23,7 +23,7 @@ VSCode is my preferred text editor for its extension system and relative speed c
 You can do this with File -> Open Folder (macOS: File -> Open)
 
 
-5. **install the following VSCode extensions:**
+5. **Install the following VSCode extensions:**
 * **EditorConfig for VS Code** - tells VSCode to follow editing rules defined in a .editorconfig file
 * **ESLint** - Checks if your code follows good JavaScript practices
 * **Vetur** - Enables code highlighting for .vue files
