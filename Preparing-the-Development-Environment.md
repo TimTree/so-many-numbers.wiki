@@ -1,6 +1,6 @@
 To develop/compile So Many Numbers, you'll need to prepare a development environment. For reference, here's how I set up mine.
 
-1. **Clone or download the so-many-numbers repository.**
+1. **Clone or [download](https://github.com/TimTree/so-many-numbers/archive/master.zip) the so-many-numbers repository.**
 
 I recommend cloning the repo by running the following Terminal command:
 
@@ -20,7 +20,7 @@ VSCode is my preferred text editor for its extension system and relative speed c
 
 4. **In VSCode, open the so-many-numbers folder you downloaded.**
 
-You can do this with File -> Open Folder
+You can do this with File -> Open Folder (macOS: File -> Open)
 
 
 5. **install the following VSCode extensions:**
@@ -33,7 +33,7 @@ Install extensions by clicking the set of blocks on the left sidebar.
 
 [img]
 
-6. **Go to VSCode's settings** (File -> Preferences -> Settings)
+6. **Go to VSCode's settings** (File -> Preferences -> Settings), macOS: (VSCode -> Preferences -> Settings)
 
 [img]
 
