@@ -12,7 +12,7 @@ Alternatively, click the above download link and unzip the files to a good place
 
 2. **Download and install [Node.js/npm](https://nodejs.org/en/)** (LTS/current doesn't matter).
 
-npm (node package manager) acts as an installer for the tools we use to create the game. Node.js (a runtime for backend apps) comes bundled with npm, which we won't use at this time
+npm (node package manager) acts as an installer for the tools we use to create the game. Node.js (a runtime for backend apps) comes bundled with npm, which we won't use at this time.
 
 3. **Download and install [VSCode](https://code.visualstudio.com/) (or [VSCodium](https://vscodium.com/)).**
 
@@ -31,15 +31,13 @@ You can do this with File -> Open Folder (macOS: File -> Open)
 
 Install extensions by clicking the set of blocks on the left sidebar.
 
-[img]
+<img src="https://i.imgur.com/8PSDmk8.png" alt="extensions list" width="700">
 
 6. **Go to VSCode's settings** (File -> Preferences -> Settings), macOS: (VSCode -> Preferences -> Settings)
 
-[img]
-
 7. **Type `json` in the Settings search file, then select `Edit in settings.json`**
 
-[img]
+<img src="https://i.imgur.com/wRjevdt.png" alt="settings search" width="700">
 
 8. **Copy and paste the following into the settings.json file:**
 
@@ -61,7 +59,9 @@ Install extensions by clicking the set of blocks on the left sidebar.
       "vetur.validation.template": false,
 ```
 
-Paste the code within the curly braces and underneath any other setting you may have.
+Paste the code within the curly braces and underneath any other setting you may have. Example below:
+
+<img src="https://i.imgur.com/Yx08999.png" alt="settings json" width="700">
 
 The ESLint validate settings tell the ESLint extension to check/fix the code on save. We disable vetur validation because ESLint will handle this, and it's better not to have things override each other.
 
@@ -79,7 +79,7 @@ npm install
 npm run serve
 ```
 
-[img]
+<img src="https://i.imgur.com/XrM82Ue.png" alt="settings json" width="700">
 
 `npm run serve` compiles the game to your local development server, which you can view by accessing `localhost:8080` on your browser.
 
